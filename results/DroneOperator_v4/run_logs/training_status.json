@@ -1,0 +1,68 @@
+{
+    "target_distance": {
+        "lesson_num": 2
+    },
+    "DroneBehavior": {
+        "checkpoints": [
+            {
+                "steps": 658605,
+                "file_path": "results\\DroneOperator_v4\\DroneBehavior\\DroneBehavior-658605.onnx",
+                "reward": null,
+                "creation_time": 1779829510.5213816,
+                "auxillary_file_paths": [
+                    "results\\DroneOperator_v4\\DroneBehavior\\DroneBehavior-658605.pt"
+                ]
+            },
+            {
+                "steps": 671000,
+                "file_path": "results\\DroneOperator_v4\\DroneBehavior\\DroneBehavior-671000.onnx",
+                "reward": null,
+                "creation_time": 1779829614.564309,
+                "auxillary_file_paths": [
+                    "results\\DroneOperator_v4\\DroneBehavior\\DroneBehavior-671000.pt"
+                ]
+            },
+            {
+                "steps": 999995,
+                "file_path": "results\\DroneOperator_v4\\DroneBehavior\\DroneBehavior-999995.onnx",
+                "reward": 10.221120975911617,
+                "creation_time": 1779830808.3632817,
+                "auxillary_file_paths": [
+                    "results\\DroneOperator_v4\\DroneBehavior\\DroneBehavior-999995.pt"
+                ]
+            },
+            {
+                "steps": 1000010,
+                "file_path": "results\\DroneOperator_v4\\DroneBehavior\\DroneBehavior-1000010.onnx",
+                "reward": 10.571162805837744,
+                "creation_time": 1779830809.4222112,
+                "auxillary_file_paths": [
+                    "results\\DroneOperator_v4\\DroneBehavior\\DroneBehavior-1000010.pt"
+                ]
+            },
+            {
+                "steps": 1200006,
+                "file_path": "results\\DroneOperator_v4\\DroneBehavior\\DroneBehavior-1200006.onnx",
+                "reward": 9.978802346414135,
+                "creation_time": 1779833327.5589218,
+                "auxillary_file_paths": [
+                    "results\\DroneOperator_v4\\DroneBehavior\\DroneBehavior-1200006.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1200006,
+            "file_path": "results\\DroneOperator_v4\\DroneBehavior.onnx",
+            "reward": 9.978802346414135,
+            "creation_time": 1779833327.5589218,
+            "auxillary_file_paths": [
+                "results\\DroneOperator_v4\\DroneBehavior\\DroneBehavior-1200006.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.12.0+cpu"
+    }
+}

@@ -1,0 +1,46 @@
+behaviors:
+  DroneBehavior:
+    trainer_type: ppo
+    hyperparameters:
+      batch_size: 64
+      buffer_size: 2048
+      learning_rate: 0.0003
+      beta: 0.005
+      epsilon: 0.2
+      lambd: 0.95
+      num_epoch: 3
+      learning_rate_schedule: linear
+    network_settings:
+      normalize: true
+      hidden_units: 128
+      num_layers: 2
+    reward_signals:
+      extrinsic:
+        gamma: 0.99
+        strength: 1.0
+    max_steps: 1200000
+    time_horizon: 32          # Уменьшили с 64, чтобы дрон быстрее реагировал на маневры машины
+    summary_freq: 5000         # Сделали 5000 вместо 10000, чтобы чаще видеть графики наград
+
+# Учебная программа теперь контролирует радиус "побега" дрона от машины
+environment_parameters:
+  target_distance:
+    curriculum:
+      - name: Lesson0 # Сначала не даем улетать дальше чем на 6+25 = 31 метр
+        completion_criteria:
+          measure: reward
+          behavior: DroneBehavior
+          signal_smoothing: true
+          min_lesson_length: 3
+          threshold: 0.2
+        value: 6.0
+      - name: Lesson1 # Даем больше свободы, так как машина уезжает дальше
+        completion_criteria:
+          measure: reward
+          behavior: DroneBehavior
+          signal_smoothing: true
+          min_lesson_length: 3
+          threshold: 0.5
+        value: 15.0
+      - name: Lesson2
+        value: 30.0
